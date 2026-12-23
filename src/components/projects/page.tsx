@@ -1,14 +1,6 @@
 /* eslint-disable @next/next/no-img-element */
 const callouts = [
   {
-    name: "My Wallet",
-    description: "Aplicação para organização financeira",
-    imageSrc: "/ProjectsImages/MyWallet.png",
-    imageAlt:
-      "Uma mão segurando uma carteira verde escura, com alguns cartões dentro.",
-    href: "#",
-  },
-  {
     name: "Gerador de Grupos",
     description: "Ferramenta para gerar grupos sortidos",
     imageSrc: "/ProjectsImages/GeradorDeGrupos.png",
@@ -24,14 +16,6 @@ const callouts = [
     imageAlt:
       "Thumb do projeto Grupo de pessoa, imagem contém muitas pessoas com alguns detalhes em verde.",
     href: "https://gerador-de-grupos-v2.vercel.app/",
-  },
-  {
-    name: "NuBank [Clone]",
-    description: "Clone da interface do NuBank",
-    imageSrc: "/ProjectsImages/CloneNuBank.png",
-    imageAlt:
-      "Wood table with porcelain mug, leather journal, brass pen, leather key ring, and a houseplant.",
-    href: "https://github.com/lucasopagodev/clone-Nubank",
   },
   {
     name: "Gerador de Folha de Ponto",
