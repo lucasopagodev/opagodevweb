@@ -37,45 +37,57 @@ export default function YouTubeVideos() {
   }, []);
 
   return (
-    <div className="container mx-auto px-4 py-8">
-      <h2 className="my-6 text-2xl font-bold text-gray-900">
-        🎥 Últimos Vídeos
-      </h2>
-      <div className="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
-        {videos.map((video) => (
-          <div
-            key={video.id}
-            className="bg-white rounded-xl shadow-lg overflow-hidden transform transition duration-300 hover:scale-105 hover:shadow-xl"
-          >
+    <div className="flex-auto">
+      <div className="mx-auto max-w-7xl px-4 sm:px-6 lg:px-8">
+        <div className="mx-auto max-w-2xl py-16 sm:py-24 lg:max-w-none lg:py-4">
+          <div className="flex flex-col gap-3 sm:flex-row sm:items-end sm:justify-between">
+            <div>
+              <h2 className="text-2xl font-semibold text-slate-900">
+                🎥 Últimos vídeos
+              </h2>
+            </div>
             <a
-              href={`https://www.youtube.com/watch?v=${video.id}`}
+              href="https://www.youtube.com/@opagodev"
               target="_blank"
               rel="noopener noreferrer"
-              className="block relative"
+              className="text-sm text-slate-500 transition-colors hover:text-slate-900"
             >
-              <div className="relative">
-                <Image
-                  src={video.thumbnail || "/placeholder.svg"}
-                  alt={video.title}
-                  width={320}
-                  height={180}
-                  className="w-full object-cover"
-                />
-                <div className="absolute inset-0 bg-black bg-opacity-40 flex items-center justify-center opacity-0 hover:opacity-100 transition-opacity duration-300">
-                  <Play className="w-16 h-16 text-white" />
-                </div>
-              </div>
-              <div className="p-4">
-                <h3 className="text-lg font-semibold text-gray-800 line-clamp-2 hover:text-blue-600 transition-colors duration-300">
-                  {video.title}
-                </h3>
-                <p className="mt-2 text-sm text-gray-600">
-                  Clique para assistir
-                </p>
-              </div>
+              Ver canal
             </a>
           </div>
-        ))}
+
+          <div className="mt-8 grid gap-6 sm:grid-cols-2 lg:grid-cols-3">
+            {videos.map((video) => (
+              <a
+                key={video.id}
+                href={`https://www.youtube.com/watch?v=${video.id}`}
+                target="_blank"
+                rel="noopener noreferrer"
+                className="group relative block overflow-hidden rounded-xl border border-slate-200/70 bg-white transition-colors hover:border-slate-300 focus-visible:outline-none focus-visible:ring-2 focus-visible:ring-slate-400/40"
+              >
+                <div className="relative aspect-video overflow-hidden bg-slate-100">
+                  <Image
+                    src={video.thumbnail || "/placeholder.svg"}
+                    alt={video.title}
+                    width={640}
+                    height={360}
+                    className="h-full w-full object-cover"
+                  />
+                  <div className="absolute inset-0 flex items-center justify-center">
+                    <span className="flex h-10 w-10 items-center justify-center rounded-full bg-white/90 text-slate-900 shadow-sm ring-1 ring-black/5 opacity-0 transition-opacity duration-300 group-hover:opacity-100">
+                      <Play className="h-4 w-4" />
+                    </span>
+                  </div>
+                </div>
+                <div className="p-4">
+                  <h3 className="text-base font-medium text-slate-900 line-clamp-2">
+                    {video.title}
+                  </h3>
+                </div>
+              </a>
+            ))}
+          </div>
+        </div>
       </div>
     </div>
   );
