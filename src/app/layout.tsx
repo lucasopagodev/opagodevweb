@@ -37,7 +37,7 @@ export default function RootLayout({
         </Script>
       </head>
       <body className={montserrat.className}>
-        <div className="container mx-auto px-16 py-8">
+        <div className="container mx-auto px-5 py-8 sm:px-8 lg:px-16">
           <Header />
           {children}
           <Footer />

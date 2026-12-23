@@ -3,13 +3,16 @@ export default function Header() {
     <header>
       <div
         id="header"
-        className="flex flex-row justify-end sm:justify-center md:justify-end space-x-4"
+        className="flex flex-wrap justify-center gap-x-4 gap-y-3 md:justify-end"
       >
         {/* <p className="hover:underline hover:decoration-green-900">
           <a href="#products">
             Produtos
           </a>
         </p> */}
+        <p className="hover:underline hover:decoration-green-900">
+          <a href="/apps">Apps</a>
+        </p>
         <p className="hover:underline hover:decoration-green-900">
           <a href="https://www.youtube.com/@opagodev" target="_blank">
             Youtube
@@ -29,7 +32,7 @@ export default function Header() {
           </a>
         </p>
         <p className="hover:underline hover:decoration-green-900">
-          <a href="#cv">
+          <a href="/#cv">
             CV
           </a>
         </p>
