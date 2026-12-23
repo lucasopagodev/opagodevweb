@@ -29,7 +29,7 @@ export const domusHub: App = {
   supportEmail: "lucasdev.rodrigues@hotmail.com",
 };
 
-export const domusHubPrivacyUrl = "https://www.termsfeed.com/live/c4b38b25-a126-4665-9a65-481efcd38b1f";
+export const domusHubPrivacyUrl = "https://opagodev.com/domus-hub/privacidade";
 export const appleEulaUrl = "https://www.apple.com/legal/internet-services/itunes/dev/stdeula/";
 
 export const apps: App[] = [domusHub, opagoPrompter];

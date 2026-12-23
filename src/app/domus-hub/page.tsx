@@ -26,10 +26,10 @@ const features = [
 ];
 
 const screenshots = [
-  { src: "tela-1.jpg", alt: "Apresentação do Domus Hub na App Store" },
-  { src: "tela-2.jpg", alt: "Organização das finanças no Domus Hub" },
-  { src: "tela-5.jpg", alt: "Controle de contas recorrentes no Domus Hub" },
-  { src: "tela-7.jpg", alt: "Organização de casas e acesso ao compartilhamento no Domus Hub" },
+  { src: "inicio.png", alt: "Domus Hub: visão geral da casa, saldo do mês e status por área" },
+  { src: "financas.png", alt: "Finanças do Domus Hub: entradas, saídas e transações do mês" },
+  { src: "compras.png", alt: "Lista de compras do Domus Hub com itens pendentes e comprados" },
+  { src: "compartilhamento.png", alt: "Domus Hub: organização de casas próprias e compartilhadas" },
 ];
 
 export default function DomusHubPage() {
@@ -58,10 +58,10 @@ export default function DomusHubPage() {
 
       <section aria-labelledby="screenshots-title" className="mt-14">
         <h2 id="screenshots-title" className="text-2xl font-semibold tracking-tight text-slate-900">Conheça por dentro.</h2>
-        <p className="mt-3 text-sm leading-7 text-slate-600">Imagens do aplicativo publicadas na App Store.</p>
+        <p className="mt-3 text-sm leading-7 text-slate-600">Uma visão da casa, das finanças e das compras que vocês organizam juntos.</p>
         <div className="mt-6 grid grid-cols-2 items-start gap-4 md:grid-cols-4">
           {screenshots.map((screenshot) => (
-            <Image key={screenshot.src} src={`/apps/domus-hub/${screenshot.src}`} alt={screenshot.alt} width={221} height={480} sizes="(max-width: 767px) 45vw, 240px" className="h-auto w-full rounded-2xl border border-slate-200" />
+            <Image key={screenshot.src} src={`/apps/domus-hub/${screenshot.src}`} alt={screenshot.alt} width={1206} height={2622} sizes="(max-width: 767px) 45vw, 240px" className="h-auto w-full rounded-2xl border border-slate-200" />
           ))}
         </div>
       </section>
